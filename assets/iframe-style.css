@@ -1,0 +1,32 @@
+:root { --radius:16px; --shadow:0 8px 30px rgba(0,0,0,.06); --bd:#e5e7eb; --ink:#111827; --muted:#6b7280; --gold:#D4AF37; }
+*{box-sizing:border-box}
+html,body{margin:0;padding:18px;background:#fff;color:var(--ink);font-family:"vazir",Vazirmatn,Tahoma,sans-serif}
+
+.orders-report{margin:0 auto;max-width:1100px}
+.dorp-toolbar{display:flex;gap:12px;align-items:center;margin:16px 0 20px;flex-wrap:wrap}
+.dorp-search{flex:1;min-width:260px;padding:12px 14px;border:1px solid var(--bd);border-radius:12px;background:#fff;outline:none}
+.dorp-tabs{display:flex;gap:6px;background:#fff;border:1px solid var(--bd);padding:4px;border-radius:12px}
+.dorp-tab{cursor:pointer;border:none;border-radius:10px;padding:8px 12px;background:transparent;color:#334155;font-weight:700;line-height:1}
+.dorp-tab.is-active{background:linear-gradient(135deg,#6d28d9,#0ea5e9);color:#fff}
+
+.dorp-export{display:flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--bd);padding:6px 8px;border-radius:12px}
+.dorp-export label{display:flex;align-items:center;gap:6px;font-weight:700;color:#334155}
+.dorp-date{padding:8px 10px;border:1px solid var(--bd);border-radius:10px;min-width:150px;background:#fff}
+.dorp-date-fa{direction:ltr}
+.dorp-btn{cursor:pointer;border:none;border-radius:10px;padding:10px 14px;font-weight:800;color:#fff;background:linear-gradient(135deg,#16a34a,#0ea5e9);box-shadow:0 3px 10px rgba(0,0,0,.1)}
+.dorp-btn:hover{opacity:.95}
+.dorp-btn.dorp-xls{background:linear-gradient(135deg,#0ea5e9,#2563eb)}
+
+#dorp-list{display:grid;grid-template-columns:1fr;gap:18px}
+.order-card{border:1px solid var(--bd);background:#fff;border-radius:16px;box-shadow:0 6px 20px rgba(0,0,0,.05);padding:16px;margin:0}
+.order-card h3{margin:.2rem 0 1rem;font-size:18px;background:linear-gradient(135deg,#6d28d9,#0ea5e9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sale-table{width:100%;border-collapse:separate;border-spacing:0 6px;box-shadow:0 0 0 1px var(--gold) inset;border-radius:12px}
+.sale-table th,.sale-table td{border:2px solid var(--gold);padding:10px 12px;border-radius:10px;background:#fff;vertical-align:top}
+.sale-table th{width:28%;background:#FFF8E1;font-weight:800}
+.sale-table tbody tr:nth-child(odd) td{background:#FFFCF2}
+.sale-table tbody tr:hover td{background:#FFF6D6}
+.muted{color:var(--muted)}
+.status--pending{color:#b45309}.status--processing{color:#0ea5e9}.status--on-hold{color:#6b7280}
+.status--completed{color:#16a34a}.status--cancelled{color:#ef4444}.status--refunded{color:#8b5cf6}
+.status--failed{color:#dc2626}.status--trash{color:#334155}
+.thumbs img, img.thumb{max-width:54px;height:auto;border:1px solid var(--bd);border-radius:8px;margin:2px}
